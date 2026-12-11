@@ -1,0 +1,38 @@
+# Dependencies & virtual environments
+node_modules/
+venv/
+.venv/
+env/
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Environment variables (keep templates tracked)
+.env
+.env.*
+!.env.example
+
+# User uploads, vector stores & local database files
+uploads/
+faiss_indexes/
+*.db
+*.sqlite
+*.sqlite3
+
+# Build outputs & logs
+dist/
+build/
+*.log
+logs/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
